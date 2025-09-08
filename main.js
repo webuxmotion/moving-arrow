@@ -1,5 +1,5 @@
 const canvas = document.getElementById("app");
-//resizeCanvas();
+resizeCanvas();
 const ctx = canvas.getContext("2d");
 const mouse = getMouse(canvas);
 
@@ -18,7 +18,7 @@ const arrows = getArrows();
 
 function getArrows() {
   const arrows = [];
-  for (let i = 0; i < 1000; i++) {
+  for (let i = 0; i < 100; i++) {
     const arrow = new MovingArrow();
     arrow.x = Math.random() * canvas.width;
     arrow.y = Math.random() * canvas.height;

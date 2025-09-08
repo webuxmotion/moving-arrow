@@ -3,7 +3,7 @@ class MovingArrow extends Arrow {
     super(params);
     this.vx = 0;
     this.vy = 0;
-    this.force = params?.force || 0.01;
+    this.force = params?.force || 0.02;
   }
 
   follow(target) {
